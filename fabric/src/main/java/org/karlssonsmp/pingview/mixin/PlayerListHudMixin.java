@@ -19,7 +19,7 @@ public class PlayerListHudMixin {
 
     @Shadow @Final private Minecraft minecraft;
 
-    @ModifyConstant(method = "extractRenderState", constant = @Constant(intValue = 13))
+    @ModifyConstant(method = "extractContents", constant = @Constant(intValue = 13))
     private int modifyPingAreaWidth(int original) {
         return original + 23;
     }
